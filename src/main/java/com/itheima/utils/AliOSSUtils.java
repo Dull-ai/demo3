@@ -13,9 +13,6 @@ import java.util.UUID;
 @Component
 public class AliOSSUtils {
 
-    private String endpoint = "https://oss-cn-hangzhou.aliyuncs.com";
-    private String accessKeyId = "LTAI5t9Nm7KmVX42zXPdW16j";
-    private String accessKeySecret = "c3X8FKMNRh4wp9sH0yV7I9K1BJcWr3";
     private String bucketName = "pokechicken";
 
     /**
